@@ -7,7 +7,7 @@
 ```perl
 use KRISP;
 
-KRISP::open (database, error)
+(object) KRISP::open (database, error)
 ```
 
 ## 설명
