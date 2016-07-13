@@ -3,11 +3,11 @@ krisp perl module APIs
 
 * [[KRISP::|API-KRISP]]
 * [[KRISP::open|API-KRISP::open]]
+* [[KRISP::set_time_interval|API-KRISP::set_time_interval]]
+* [[KRISP::set_debug|API-KRISP::set_debug]]
 * [[KRISP::search|API-KRISP::search]]
 * [[KRISP::search_ex|API-KRISP::search_ex]]
 * [[KRISP::close|API-KRISP::close]]
-* [[KRISP::set_time_interval|API-KRISP::set_time_interval]]
-* [[KRISP::set_debug|API-KRISP::set_debug]]
 * [[KRISP::mod_version|API-KRISP::mod_version]]
 * [[KRISP::version|API-KRISP::version]]
 * [[KRISP::ip2long|API-KRISP::ip2long]]
