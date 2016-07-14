@@ -20,10 +20,21 @@ Print libkrisp debug messages to standard out.
 ## USAGE
 ```perl
 use KRISP;
+use Data::Dumper;
 
-$kr = new KRISP;
-$db = $kr->open (undef, $error);
+my $kr = new KRISP;
+my $db = $kr->open (undef, $error);
+
+if ( ! defined $db ) {
+    printf "ERROR: %s\n", $error;
+    exit (1);
+}
+
 $kr->set_debug ($db, $kr->true);
+
+my $info = $kr->search ($db, 'naver.com');
+print Dumper ($info);
+
 $kr->close ($db);
 ```
 
