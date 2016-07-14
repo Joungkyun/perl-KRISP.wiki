@@ -5,7 +5,7 @@
 ```perl
 user KRISP;
 
-(void) KRISP::set_time_interval (int);
+(void) KRISP::set_time_interval (handle, sec);
 ```
 
 ## 설명
@@ -19,7 +19,7 @@ use KRISP;
 
 $kr = new KRISP;
 $db = $kr->open (undef, $error);
-$kr->set_time_interval (5);
+$kr->set_time_interval ($db, 5);
 $kr->close ($db);
 ```
 
