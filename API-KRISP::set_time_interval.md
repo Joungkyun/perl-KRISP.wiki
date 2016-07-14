@@ -6,7 +6,7 @@ user KRISP;
 ```
 
 ***handle***
-> Return value of ***[[KRISP::open|API-KRISP::open]] method.
+> Return value of ***[[KRISP::open|API-KRISP::open]]*** method.
 
 ***sec***
 > Peroid of database modified time check. If you set 0, ***libkrisp*** don’t check changes of database.
