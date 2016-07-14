@@ -11,8 +11,8 @@ user PERL
 ***host***
 > Searching host or IP address
 
-***error***
-> ***(optional)*** Set this variable, if occures error on open method, allocates error messages on this variable.
+***error*** (optional)
+> Set this variable, if occures error on open method, allocates error messages on this variable.
 
 ## DESCRIPTION
 Returns network information about given host that includes netowork informations, nation informations and isp informations.
