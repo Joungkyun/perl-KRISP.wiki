@@ -1,17 +1,23 @@
-## 사용법
+## SYNOPSIS
 ```perl
 user PERL
 
 (hashref) KRISP::search (handle, host[, error])
 ```
 
+***handle***
+> Return value of ***[[KRISP::open|API-KRISP::open]] method.
 
+***host***
+> Searching host or IP address
+
+***error***
+> ***(optional)*** Set this variable, if occures error on open method, allocates error messages on this variable.
 
 ## DESCRIPTION
-주어진 ip 또는 호스트 이름에 대한 정보를 검색 합니다. ***KRISP::search*** API는 기본적으로,
-database의 krisp table을 검색 합니다.
+Returns network information about given host that includes netowork informations, nation informations and isp informations.
 
-krisp table 외에 다른 table을 생성하여 관리하기 위해서는 ***[[KRISP::search_ex|API-KRISP::search_ex]]***를 사용할 수 있습니다.
+Basically, this mehtod search at ***krisp*** table. If you want to search at other table, you can use ***[[KRISP::search_ex|API-KRISP::search_ex]]*** method.
 
 ## EXAMPLE
 ```perl
