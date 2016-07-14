@@ -1,0 +1,25 @@
+## 이름
+***KRISP::set_debug*** - debug message를 출력
+
+## 사용법
+```perl
+user KRISP;
+
+(void) KRISP::set_debug (handle, bool);
+```
+
+## 설명
+***[libkrisp](https://github.com/Joungkyun/libkrisp)***는 database 파일이 변경 되었을 경우, database 파일을 재오픈 하는 기능이 있습니다. ***KRISP::set_time_interval*** api를 이용하여, ***mtime*** 검사 주기를 설정 할 수 있습니다.
+
+기본값은 ***0***으로, database 변경을 검사하지 않습니다.
+
+## 사용법
+```perl
+use KRISP;
+
+$kr = new KRISP;
+$db = $kr->open (undef, $error);
+$kr->set_time_interval (5);
+$kr->close ($db);
+```
+
