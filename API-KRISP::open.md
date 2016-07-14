@@ -1,8 +1,4 @@
-## 이름
-
-***KRISP::open*** - krisp database handle을 생성
-
-## 사용법
+## SYNOPSIS
 
 ```perl
 use KRISP;
@@ -10,15 +6,19 @@ use KRISP;
 (object) KRISP::open (database, error)
 ```
 
-## 설명
+***database***
+> ***(optional)*** Specifies krisp database file path. If don’t given this value,
+libkrisp is excutes by default value that set libkrisp compile times.
 
-krisp database handle을 생성 합니다.
+***error***
+> ***(optional)*** Set this variable, if occures error on open method,
+allocates error messages on this variable.
 
-첫번째 인자는 krisp database file을 지정 합니다. 값을 ***undef***로 지정할 경우, ***[libkrisp](https://github.com/Joungkyun/libkrisp)***의 기본 database file을 사용 합니다.
+## DESCRIPTION
 
-두번째 인자는 database 실패 시의 에러 메시지가 저장이 됩니다.
+Open the krisp database and return database handle.
 
-## 예제
+## EXAMPLE
 
 ```perl
 user KRISP;
