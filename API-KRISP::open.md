@@ -23,8 +23,8 @@ krisp database handle을 생성 합니다.
 ```perl
 user KRISP;
 
-$kr = new KRISP;
-$db = $kr->open (undef, $err);
+my $kr = new KRISP;
+my $db = $kr->open (undef, $err);
 if ( ! defined $db ) {
     printf "Error: %s\n", $err;
     exit (1);
