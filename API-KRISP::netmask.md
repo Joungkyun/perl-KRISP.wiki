@@ -2,7 +2,7 @@
 ```perl
 use KRISP;
 
-(string) KRISP::netmask ($start, $end);
+(string) KRISP::netmask (start, end);
 ```
 
 ***start***
