@@ -6,7 +6,7 @@ user PERL
 ```
 
 ***handle***
-> Return value of ***[[KRISP::open|API-KRISP::open]] method.
+> Return value of ***[[KRISP::open|API-KRISP::open]]*** method.
 
 ***host***
 > Searching host or IP address
