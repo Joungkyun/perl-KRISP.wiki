@@ -3,7 +3,7 @@
 ```perl
 use KRISP;
 
-(object) KRISP::open (database, error)
+(object) KRISP::open (database[, error])
 ```
 
 ***database***
