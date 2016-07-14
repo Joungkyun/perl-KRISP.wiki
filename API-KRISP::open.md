@@ -7,12 +7,11 @@ use KRISP;
 ```
 
 ***database***
-> ***(optional)*** Specifies krisp database file path. If don’t given this value,
-libkrisp is excutes by default value that set libkrisp compile times.
+> Specifies krisp database file path. If you give empty value or ***undef***,
+libkrisp is executes by default value that set libkrisp compile times.
 
-***error***
-> ***(optional)*** Set this variable, if occures error on open method,
-allocates error messages on this variable.
+***error*** (optional)
+> Set this variable, if occures error on open method, allocates error messages on this variable.
 
 ## DESCRIPTION
 
