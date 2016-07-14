@@ -6,7 +6,7 @@ user KRISP;
 ```
 
 ***handle***
-> Return value of [[KRISP::open|API-KRISP::open]] method.
+> Return value of ***[[KRISP::open|API-KRISP::open]]*** method.
 
 ***bool***
 >Default value is KRISP::true (1). Set KRISP::true or 1, search method is printed debug messages to standard out. If you want to no debug messages, set KRISP::false or 0.
