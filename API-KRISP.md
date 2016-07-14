@@ -6,4 +6,4 @@ use KRISP;
 ```
 
 ## DESCRIPTION
-Returns a new KRISP object.
+KRISP constructor. Returns a new KRISP object.
