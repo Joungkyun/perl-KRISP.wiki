@@ -17,7 +17,7 @@ debug messages to standard out. If you want to no debug messages, set KRISP::fal
 ## DESCRIPTION
 Print libkrisp debug messages to standard out.
 
-## USAGE
+## EXAMPLE
 ```perl
 use KRISP;
 use Data::Dumper;
