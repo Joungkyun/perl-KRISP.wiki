@@ -27,7 +27,7 @@ if ( ! defined $db ) {
     exit (1);
 }
 
-$info = kr->search ($db, 'naver.com');
+my $info = $kr->search ($db, 'naver.com');
 print Dumper ($info);
 
 $kr->close ($db);
