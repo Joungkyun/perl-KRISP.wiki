@@ -1,20 +1,19 @@
-## 이름
-***KRISP::search*** - ***krisp*** database에서 IP에 대한 정보를 검색하여 반환
-
 ## 사용법
 ```perl
 user PERL
 
-(hashref) KRISP::search (handle, host)
+(hashref) KRISP::search (handle, host[, error])
 ```
 
-## 설명
+
+
+## DESCRIPTION
 주어진 ip 또는 호스트 이름에 대한 정보를 검색 합니다. ***KRISP::search*** API는 기본적으로,
 database의 krisp table을 검색 합니다.
 
 krisp table 외에 다른 table을 생성하여 관리하기 위해서는 ***[[KRISP::search_ex|API-KRISP::search_ex]]***를 사용할 수 있습니다.
 
-## 예제
+## EXAMPLE
 ```perl
 use KRISP;
 use Data::Dumper;
