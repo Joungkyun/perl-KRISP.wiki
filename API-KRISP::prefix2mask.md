@@ -2,7 +2,7 @@
 ```perl
 use KRISP;
 
-(string) KRISP::prefix2mask ($cidr);
+(string) KRISP::prefix2mask (cidr);
 ```
 
 ***cidr***
