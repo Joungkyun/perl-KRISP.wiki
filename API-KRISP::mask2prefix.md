@@ -9,7 +9,7 @@ use KRISP;
 > dotted network mask
 
 ## DESCRTIPTION
-returns CIDR value about given network mask.
+returns [CIDR](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing) value about given network mask.
 
 ## EXAMPLE
 ```perl
