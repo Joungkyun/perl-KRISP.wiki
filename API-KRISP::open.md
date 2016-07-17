@@ -3,14 +3,14 @@
 ```perl
 use KRISP;
 
-(object) KRISP::open ([database[, error]])
+(object) KRISP::open ([(string) $database[, (string) &$error]])
 ```
 
-***database***
+***$database***
 > Specifies krisp database file path. If you give empty value or ***undef***,
 [libkrisp](https://github.com/Joungkyun/libkrisp) is executes by default value that set [libkrisp](https://github.com/Joungkyun/libkrisp) compile times.
 
-***error*** (optional)
+***$error*** (optional)
 > Set this variable, if occurs error on open method, allocates error messages on this variable.
 
 ## DESCRIPTION
