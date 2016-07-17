@@ -2,14 +2,14 @@
 ```perl
 use KRISP;
 
-(unsigned int) KRISP::ip2long (ipaddr);
+(unsigned int) KRISP::ip2long ((string) $ipaddr);
 ```
 
-***ipaddr***
+***$ipaddr***
 > IPv4 address
 
 ## DESCRTIPTION
-returns 32bit positive integer about given IPv4 address.
+returns 32 bit positive integer about given IPv4 address.
 
 ## EXAMPLE
 ```perl
