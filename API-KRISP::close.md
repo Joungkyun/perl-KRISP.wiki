@@ -3,10 +3,10 @@
 ```perl
 use KRISP;
 
-(void) KRISP::close (database)
+(void) KRISP::close ((object) $handle)
 ```
 
-***database***
+***$handle***
 > Return value of ***[[KRISP::open|API-KRISP::open]]*** method.
 
 ## DESCRIPTION
