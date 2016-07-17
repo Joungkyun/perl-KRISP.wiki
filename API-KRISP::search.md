@@ -12,12 +12,12 @@ user PERL
 > Searching host or IP address
 
 ***error*** (optional)
-> Set this variable, if occures error on open method, allocates error messages on this variable.
+> Set this variable, if occurs error on open method, allocates error messages on this variable.
 
 ## DESCRIPTION
-Returns network information about given host that includes netowork informations, nation informations and isp informations.
+Returns network information about given host that includes network information, country information and ISP information.
 
-Basically, this mehtod search at ***krisp*** table. If you want to search at other table, you can use ***[[KRISP::search_ex|API-KRISP::search_ex]]*** method.
+Basically, this method search at ***krisp*** table. If you want to search at other table, you can use ***[[KRISP::search_ex|API-KRISP::search_ex]]*** method.
 
 ## EXAMPLE
 ```perl
