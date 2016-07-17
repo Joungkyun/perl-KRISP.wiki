@@ -15,7 +15,7 @@ use KRISP;
 > Set this variable, if occurs error on open method, allocates error messages on this variable.
 
 ## DESCRIPTION
-Returns network information about given host that includes network information, country information and ISP information.
+Returns network information that includes network information, country information and ISP information about given host.
 
 Basically, this method search at ***krisp*** table. If you want to search at other table, you can use ***[[KRISP::search_ex|API-KRISP::search_ex]]*** method.
 
