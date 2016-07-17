@@ -2,10 +2,10 @@
 ```perl
 use KRISP;
 
-(string) KRISP::mask2prefix (mask);
+(string) KRISP::mask2prefix ((string) $mask);
 ```
 
-***mask***
+***$mask***
 > dotted network mask
 
 ## DESCRTIPTION
