@@ -20,7 +20,7 @@ user PERL
 ## DESCRIPTION
 If you want to search your table that makes by you in krisp database, you can use this method.
 
-Search on given table and returns network information about given host that includes network information, nation information and isp information.
+Search on given table and returns network information about given host that includes network information, country information and ISP information.
 
 ## EXAMPLE
 ```perl
