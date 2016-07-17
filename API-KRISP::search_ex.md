@@ -1,20 +1,20 @@
 ## SYNOPSIS
 ```perl
-user PERL
+use KRISP;
 
-(hashref) KRISP::search_ex (handle, host, table[, error])
+(hashref) KRISP::search_ex ((object) $handle, (string) $host, (string) $table[, (string) &$error])
 ```
 
-***handle***
+***$handle***
 > Return value of ***[[KRISP::open|API-KRISP::open]]*** method.
 
-***host***
+***$host***
 > Searching host or IP address
 
-***table***
+***$table***
 > Searching table on krisp database
 
-***error*** (optional)
+***$error*** (optional)
 > Set this variable, if occurs error on open method, allocates error messages on this variable.
 
 ## DESCRIPTION
