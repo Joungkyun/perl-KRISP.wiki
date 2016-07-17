@@ -1,6 +1,6 @@
 ## SYNOPSIS
 ```perl
-user KRISP;
+use KRISP;
 
 (void) KRISP::set_debug ((object) $handle[, (bool) $bool]);
 ```
