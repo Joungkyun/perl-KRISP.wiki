@@ -1,14 +1,14 @@
 ## SYNOPSIS
 ```perl
-user KRISP;
+use KRISP;
 
-(void) KRISP::set_time_interval (handle, sec);
+(void) KRISP::set_time_interval ((object) $handle, (int) $sec);
 ```
 
-***handle***
+***$handle***
 > Return value of ***[[KRISP::open|API-KRISP::open]]*** method.
 
-***sec***
+***$sec***
 > Peroid of database modified time check. If you set 0, ***libkrisp*** don’t check changes of database.
 
 ## DESCRIPTION
