@@ -2,7 +2,11 @@
 ```perl
 use KRISP;
 
-(hashref) KRISP::search_ex ((object) $handle, (string) $host, (string) $table[, (string) &$error])
+(hashref) KRISP::search_ex (
+    (object) $handle,
+    (string) $host,
+    (string) $table[, (string) &$error]
+)
 ```
 
 ***$handle***
