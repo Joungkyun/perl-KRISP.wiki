@@ -2,14 +2,14 @@
 ```perl
 use KRISP;
 
-(string) KRISP::long2ip (longaddr);
+(string) KRISP::long2ip ((unsigned int) $longaddr);
 ```
 
-***longaddr***
-> 32bit positive integer about IPv4 address
+***$longaddr***
+> 32 bit positive integer about IPv4 address
 
 ## DESCRTIPTION
-returns dotted ip address about 32bit positive integer.
+returns dotted ip address about 32 bit positive integer.
 
 ## EXAMPLE
 ```perl
