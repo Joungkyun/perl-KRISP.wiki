@@ -2,16 +2,16 @@
 ```perl
 user PERL
 
-(hashref) KRISP::search (handle, host[, error])
+(hashref) KRISP::search ((object) $handle, (string) $host[, (string) &$error])
 ```
 
-***handle***
+***$handle***
 > Return value of ***[[KRISP::open|API-KRISP::open]]*** method.
 
-***host***
+***$host***
 > Searching host or IP address
 
-***error*** (optional)
+***$error*** (optional)
 > Set this variable, if occurs error on open method, allocates error messages on this variable.
 
 ## DESCRIPTION
