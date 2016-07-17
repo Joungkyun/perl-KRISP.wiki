@@ -1,6 +1,6 @@
 ## SYNOPSIS
 ```perl
-user PERL
+use KRISP;
 
 (hashref) KRISP::search ((object) $handle, (string) $host[, (string) &$error])
 ```
