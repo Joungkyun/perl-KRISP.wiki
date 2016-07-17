@@ -2,14 +2,14 @@
 ```perl
 use KRISP;
 
-(string) KRISP::prefix2mask (cidr);
+(string) KRISP::prefix2mask ((int) cidr);
 ```
 
-***cidr***
+***$cidr***
 > Classless Inter-Domain Routing value ([CIDR](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing))
 
 ## DESCRTIPTION
-returns dotted subnet mask about given [CIDR](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing)
+returns dotted network mask about given [CIDR](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing)
 
 ## EXAMPLE
 ```perl
