@@ -2,13 +2,13 @@
 ```perl
 use KRISP;
 
-(string) KRISP::netmask (start, end);
+(string) KRISP::netmask ((string) $start, (string) $end);
 ```
 
-***start***
+***$start***
 > first address of given range
 
-***end***
+***$end***
 > last address of given range
 
 ## DESCRTIPTION
