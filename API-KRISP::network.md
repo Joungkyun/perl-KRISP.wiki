@@ -2,13 +2,13 @@
 ```perl
 use KRISP;
 
-(string) KRISP::network (ipv4, mask);
+(string) KRISP::network ((string) $ipv4, (string) $mask);
 ```
 
-***ipv4***
+***$ipv4***
 > dotted IPv4 address
 
-***mask***
+***$mask***
 > dotted network mask
 
 ## DESCRTIPTION
